@@ -1,0 +1,9 @@
+<mat-card class="column" aria-label="{{cardTitle}}">
+  <mat-card-header>
+    <mat-card-title>{{cardTitle}}</mat-card-title>
+  </mat-card-header>
+  <mat-list role="list">
+    <app-task *ngFor="let t of taskItems" [item]="t" (deleteItem)="deleteTask($event)" (updateItemStatus)="updateStatus($event)"></app-task>
+    <mat-list-item *ngIf="taskItems && taskItems?.length === 0">No tasks</mat-list-item>
+  </mat-list>
+</mat-card>

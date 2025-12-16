@@ -1,0 +1,33 @@
+.add-task {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 12px;
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+.content { display: flex; flex-direction: column; gap: 12px; }
+
+.columns {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.column {
+  flex: 1 1 0;
+  min-width: 200px;
+  max-height: 80vh;
+  overflow-y: auto;
+}
+
+mat-card {
+  padding: 8px;
+}
+
+mat-card-header {
+  padding-bottom: 8px;
+}
+

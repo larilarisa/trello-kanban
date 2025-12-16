@@ -1,0 +1,33 @@
+.task-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.task-row .left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0; /* allow text truncation */
+}
+
+.task-title {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.task-list-item-button {
+  margin-left: 12px;
+}
+
+/* Ensure checkbox aligns nicely with content */
+mat-checkbox {
+  margin-inline-end: 6px;
+}
+
+/* Make sure the delete icon button doesn't grow */
+.task-actions {
+  flex: 0 0 auto;
+}

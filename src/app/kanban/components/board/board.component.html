@@ -1,0 +1,17 @@
+ <div class="board-container">
+   <h2>KANBAN BOARD</h2>
+      <div class="add-task" role="form" aria-label="Add task">
+        <mat-form-field appearance="outline">
+          <mat-label>New task</mat-label>
+          <input matInput type="text" [value]="newTitle()" (input)="newTitle.set($any($event.target).value)" placeholder="Add new task" />
+        </mat-form-field>
+        <button mat-raised-button color="primary" (click)="addTask()" aria-label="Add task">Add</button>
+      </div>
+      <div class="columns">
+        <app-card class="column" [taskItems]="todo$ | async" cardTitle="To Do" (deleteItem)="deleteTask($event)" (updateItemStatus)="updateStatus($event)"></app-card>
+
+        <app-card class="column" [taskItems]="inProgress$ | async" cardTitle="In Progress" (deleteItem)="deleteTask($event)" (updateItemStatus)="updateStatus($event)"></app-card>
+
+        <app-card class="column" [taskItems]="done$ | async" cardTitle="Done" (deleteItem)="deleteTask($event)" (updateItemStatus)="updateStatus($event)"></app-card>
+      </div>
+    </div>

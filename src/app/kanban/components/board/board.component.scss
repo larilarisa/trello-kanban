@@ -1,0 +1,52 @@
+.board-container {
+  width: 100%;
+  margin: 0 auto; /* center horizontally */
+  box-sizing: border-box;
+  padding-left: 16px;
+  padding-right: 16px;
+
+  padding: 18px; /* add padding to keep content from touching the border */
+}
+
+/* On laptop and wider screens, make container half width and centered */
+@media (min-width: 1024px) {
+  .board-container {
+    width: 50%;
+    max-width: 900px; /* prevent excessive width on large displays */
+  }
+}
+
+
+.add-task {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 12px;
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+.content { display: flex; flex-direction: column; gap: 12px; }
+
+.columns {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.column {
+  flex: 1 1 0;
+  min-width: 200px;
+  max-height: 80vh;
+  overflow-y: auto;
+}
+
+mat-card {
+  padding: 8px;
+}
+
+mat-card-header {
+  padding-bottom: 8px;
+}
+

@@ -1,0 +1,16 @@
+<mat-list-item>
+    <div class="task-row" cdkDrag>
+        <div class="left">
+            <div class="task-title">{{ item.title }}</div>
+           
+        </div>
+        <div class="task-actions">
+            <button mat-icon-button color="primary" (click)="changeItemStatus()" aria-label="Change status">
+                <mat-icon>autorenew</mat-icon>
+            </button>
+            <button mat-icon-button color="warn" (click)="deleteTask(item.id)" aria-label="Delete task">
+                <mat-icon>delete</mat-icon>
+            </button>
+        </div>
+    </div>
+</mat-list-item>
